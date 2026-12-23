@@ -14,6 +14,15 @@ $(call inherit-product, device/xiaomi/vermeer/device.mk)
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Rising Flags
+RISING_MAINTAINER= Lunark :3
+TARGET_ENABLE_BLUR := true
+WITH_GMS := true
+TARGET_DEFAULT_PIXEL_LAUNCHER := true
+TARGET_HAS_UDFPS := true
+TARGET_FACE_UNLOCK_SUPPORTED := true
+TARGET_SUPPORTS_QUICK_TAP := true
+
 PRODUCT_DEVICE := vermeer
 PRODUCT_NAME := lineage_vermeer
 PRODUCT_BRAND := POCO
@@ -26,4 +35,6 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="vermeer_global-user 16 BP2A.250605.031.A3 OS3.0.306.0.WNKMIXM release-keys" \
     BuildFingerprint=POCO/vermeer_global/vermeer:16/BP2A.250605.031.A3/OS3.0.306.0.WNKMIXM:user/release-keys \
     DeviceProduct=vermeer \
-    SystemName=vermeer_global
+    SystemName=vermeer_global \
+    RisingChipset="Snapdragon® 8 Gen 2" \
+    RisingMaintainer="Lunark :3"
